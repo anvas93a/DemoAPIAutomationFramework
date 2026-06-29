@@ -38,5 +38,5 @@ jobs:
       uses: dorny/test-reporter@v1
       with:
         name: TestNG Results
-        path: target/surefire-reports/junitreports/TEST-*.xml
+        path: target/surefire-reports/junitreports/*.xml
         reporter: java-junit
