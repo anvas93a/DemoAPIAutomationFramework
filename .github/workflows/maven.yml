@@ -26,6 +26,13 @@ jobs:
     - name: Execute Tests
       run: mvn clean test -Dsuite=testng.xml -X
 
+    - name: Debug report files
+      if: always()
+      run: |
+       echo "Generated files:"
+       find target/surefire-reports
+     -type f
+
     - name: Upload a Build Artifact
       if: always()
       uses: actions/upload-artifact@v7.0.1
